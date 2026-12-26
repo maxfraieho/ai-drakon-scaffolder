@@ -1,17 +1,10 @@
----
-status: proposed
-date: 2026-08-20
-deciders: Q, platform architecture
-spec: specs/005-product-reframing/plan.md
-supersedes:
-superseded-by:
----
 
-# 0021. Unify knowledge sources behind a KnowledgeProvider interface
 
-## Context
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
 
-Four independent knowledge implementations exist: an in-Worker vector index
+**Цей документ пов'язаний з:**
+- [[adr/0022-harness-adapter-abstraction]] — наступний розділ (0022 harness adapter abstraction)ations exist: an in-Worker vector index
 (`handleKbIndex`, `handleKbSearch`, with `cosineSimilarity` and `md5Hex`
 implemented inline); a NotebookLM bridge (`src/server/notebooklm-mcp.ts`); the
 Garden note graph with wikilinks and backlinks (`src/lib/garden/`); and GitNexus

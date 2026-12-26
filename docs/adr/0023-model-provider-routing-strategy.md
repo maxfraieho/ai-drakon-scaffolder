@@ -1,17 +1,10 @@
----
-status: proposed
-date: 2026-08-20
-deciders: Q, platform architecture
-spec: specs/005-product-reframing/plan.md
-supersedes:
-superseded-by:
----
 
-# 0023. Promote the LLM proxy to a governed model-router primitive
 
-## Context
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
 
-`services/llm-gateway` (TypeScript) and `services/llm-proxy` (Python) exist as
+**Цей документ пов'язаний з:**
+- [[adr/0024-audit-and-trace-model]] — наступний розділ (0024 audit and trace model)peScript) and `services/llm-proxy` (Python) exist as
 incidental plumbing, with a third path through `services/shared/llm_client.py`.
 `TeamSettings` already models `llmProvider: "proxy" | "anthropic" | "openai"` and
 an optional `proxyUrl`, and `BillingProfile` already carries `llmQuotaMonthly` and

@@ -1,9 +1,10 @@
-# Workforce UI — Consolidated Plan (de-duplicated)
 
-**Status: GATED. NOT cleared for implementation. Do not start Packet 1 / Slice 5.1 code.**
 
-**Date**: 2026-08-25 (consolidated 2026-08-25, verified and harmonized the same day)
-**Author**: Claude — consolidation pass reconciling two overlapping planning artifacts
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу**Author**: Claude — consolidation pass reconciling two overlapping planning artifacts
 drafted independently on two other machines, followed by a live-code verification pass and
 a harmonization pass.
 **Governing ADR**: [`docs/adr/0026-organizational-ai-workforce-vision.md`](../adr/0026-organizational-ai-workforce-vision.md)
