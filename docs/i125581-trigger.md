@@ -4,7 +4,7 @@ tags: []
 updated: "2026-12-26"
 ---
 
-trigger hook run i125581 docker
+trigger hook run i125581 env
 
 ## Семантичні зв'язки
 **Цей документ є частиною:** [[INDEX]]
