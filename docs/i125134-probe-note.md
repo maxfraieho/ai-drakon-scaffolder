@@ -4,7 +4,7 @@ tags: ["probe"]
 updated: "2026-12-26"
 ---
 
-probe note v3 for i125134
+probe note v4 for i125134
 
 ## Семантичні зв'язки
 **Цей документ є частиною:** [[INDEX]]
