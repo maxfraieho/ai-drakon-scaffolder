@@ -1,10 +1,4 @@
----
-title: "i125872 trigger2"
-tags: []
-updated: "2026-12-26"
----
 
-trigger hook run i125872 sweep 2
 
 ## Семантичні зв'язки
 **Цей документ є частиною:** [[INDEX]]

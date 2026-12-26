@@ -1,12 +1,10 @@
-# AI-DRAKON — SDD Book
 
-**Дата:** 2026-08-18
-**Гілка:** main, коміт `413e0051`
 
-## Про цю книгу
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
 
-Повна архітектурна документація проєкту `ai-drakon-scaffolder` у форматі
-Spec-Driven Development (SDD). Не дайджест і не звіт про сесію — постійна
+**Цей документ пов'язаний з:**
+- [[research-org-workforce-vision-2026-08-24/0012-bidirectional-drakon-ir]] — наступний розділ (0012 bidirectional drakon ir)� не звіт про сесію — постійна
 книга рішень (ADR, Architecture Decision Records) та актуальних
 специфікацій, зібрана після завершення brownfield-міграції на SDD-методику.
 
