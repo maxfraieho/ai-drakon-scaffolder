@@ -63,3 +63,9 @@ architect plans real implementation work against it.
 - Once research comes back: update ADR-0026 (or write ADR-0027+) with resolved answers to
   its open questions, then a `specs/NNN-.../spec.md`, before any implementation planning
   starts — same discipline as every other slice this project has used.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

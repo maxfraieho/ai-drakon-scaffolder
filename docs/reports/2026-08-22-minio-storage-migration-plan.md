@@ -168,3 +168,9 @@ Do not:
 ---
 
 **No production code was changed. No configuration was changed. No credentials were rotated. No deployment was performed. No data was copied or deleted. No commit was created. No push was performed.**
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-22-phase2-slice8-route-contract-migration]] — наступний розділ (2026 08 22 phase2 slice8 route contract migration)

@@ -151,3 +151,9 @@ function resourceMatches(granted: string | undefined, requested: string | undefi
 | `GET /v1/pipeline/status` | Legacy FastAPI `:8766` (planned migration) | Appwrite target unresolved | Low |
 | `POST /v1/agents/chat/:agentId`| Legacy FastAPI `:8766` (planned migration) | Appwrite target unresolved | Medium |
 | `GET /v1/pipeline/stream/:jobId`| Legacy FastAPI SSE (planned migration) | Appwrite polling is proposed, not verified | Low |
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

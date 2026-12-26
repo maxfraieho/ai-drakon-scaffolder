@@ -1169,3 +1169,9 @@ O-2 … O-8, and pre-merge review of 3.3. Lowest-priority blocker: it constrains
 ---
 
 *Produced by a local Claude-Opus subagent on 2026-08-23 while the Oracle host was unavailable. Planning-only: nothing was edited, committed, pushed, deployed, or rotated. No credential was used beyond SSH access to the two working clones. Every claim above is labelled DIRECT_SOURCE, GITNEXUS, EXTERNAL_SOURCE, MEMORY_CONTEXT, INFERENCE, UNKNOWN, or DEFERRED_UNTIL_25 at its point of use or in the table row that carries it.*
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-30-adr-0028-followup-gaps]] — наступний розділ (2026 08 30 adr 0028 followup gaps)

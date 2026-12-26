@@ -194,3 +194,9 @@ interface HarnessAdapter {
 ---
 
 Source: full analysis in [`docs/plans/ai-drakon-saas-architecture.md`](../plans/ai-drakon-saas-architecture.md). Authorised by [ADR-0016](../adr/0016-product-reframing-spec-driven-meta-harness-saas.md).
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[architecture/_INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[architecture/_INDEX]] — переглянути всі документи розділу

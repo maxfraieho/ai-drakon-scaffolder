@@ -96,3 +96,9 @@ report's summary of it?) via GitNexus before this becomes real plan/ADR text —
 the Slice 5.1 architect plan's governance section as a noted future extension, not
 in-scope for the first slice itself (this is Slice 4.0-4.3 territory, still blocked on
 3.5/3.7 per CURRENT-PLAN.md).
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

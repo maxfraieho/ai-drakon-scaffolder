@@ -61,3 +61,9 @@ superseded-by: null
 ## Додаткова інформація
 
 Pilot target: `https://github.com/maxfraieho/vydra-swiss-survey`; branch: `astryx-ui-refactor`. Appwrite first-run status remains unknown until repository config and console/runtime checks are available.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[sdd-book/9000-spec-frontend-baseline]] — наступний розділ (9000 spec frontend baseline)

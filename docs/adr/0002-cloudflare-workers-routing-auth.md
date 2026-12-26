@@ -65,3 +65,8 @@ superseded-by: null
 ## Додаткова інформація
 Воркер `drakon-antigravity-worker` обслуговує ендпоінти API, зокрема `/v1/codegen`, `/v1/codegen-status`, маршрутизує запити до агентів та забезпечує підписаний доступ до сховища схем алгоритмів MinIO.
 
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0003-gitnexus-code-knowledge-graph]] — наступний розділ (0003 gitnexus code knowledge graph)

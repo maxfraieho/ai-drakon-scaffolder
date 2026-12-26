@@ -355,3 +355,9 @@ Confirmed test files: `services/deterministic-engine/src/__tests__/main.characte
 ---
 
 **No production code was changed. No commit was created. No push was performed.**
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-22-phase3-slice3.0b-d1-binding-bootstrap]] — наступний розділ (2026 08 22 phase3 slice3.0b d1 binding bootstrap)

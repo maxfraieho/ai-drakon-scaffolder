@@ -55,3 +55,9 @@ AI-DRAKON використовує TanStack Start/Router для SSR та file-ba
 ## Додаткова інформація
 
 ADR-0006 визначає mirror/build contract; цей ADR уточнює generated artifact і CI parity gate.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[sdd-book/0008-arbiter-promotion-policy]] — наступний розділ (0008 arbiter promotion policy)

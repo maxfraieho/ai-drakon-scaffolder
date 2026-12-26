@@ -276,3 +276,9 @@ Frontend build contract is external Cloudflare Pages configuration: build from `
 ### Worker and Appwrite
 
 Worker deployment uses manual Wrangler command documented in `AGENTS.md` and `cloudflare-worker/worker-wrangler.toml`. Appwrite Functions use manual console/CLI deployment per function config; no repository workflow automates either path.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

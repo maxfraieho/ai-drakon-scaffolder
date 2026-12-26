@@ -60,3 +60,8 @@ superseded-by: null
 ## Додаткова інформація
 Інструменти MemPalace інтегровані через MCP-сервер (`mempalace`), забезпечуючи запис та зчитування щоденників сесій (`mempalace_diary_write`, `mempalace_diary_read`), а також ведення графу знань проєкту.
 
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0005-three-fastapi-microservices]] — наступний розділ (0005 three fastapi microservices)

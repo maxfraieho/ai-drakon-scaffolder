@@ -136,3 +136,9 @@
 | 66 | POST | `/v1/github/create-repo` | 4158–4207 | owner | high | Positioned after global owner gate. Retrieves user's GitHub token from Appwrite profile and creates repo via GitHub API. |
 | 67 | POST | `/v1/agents/:agentId/chat` | 4210–4213 | owner | high | Positioned after global owner gate. Matched via regex `^\/v1\/agents\/([^\/]+)\/chat$`. Proxies chat requests for `drakon`, `architect`, `docs`. Note: `sonate-solidaire` is handled by route #25. |
 | 68 | ANY | `*` | 4218 | owner | high | Fallback 404 handler (`errorResponse('Not found', 404, ...)`). Unauthenticated requests for unmatched routes are blocked at line 2868 with 401 Unauthorized before reaching this response. |
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

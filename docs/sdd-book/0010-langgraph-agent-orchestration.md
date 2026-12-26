@@ -55,3 +55,9 @@ superseded-by: null
 ## Додаткова інформація
 
 Evidence: `services/architect-agent/pyproject.toml`, `services/architect-agent/pipeline/`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[sdd-book/0011-repository-semantic-graph]] — наступний розділ (0011 repository semantic graph)

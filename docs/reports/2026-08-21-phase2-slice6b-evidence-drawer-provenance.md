@@ -41,3 +41,9 @@ Untouched: everything AGY listed (`packages/harness-contract/*`, `packages/polic
 ## 6. Follow-up recommendation
 
 Before adding any provenance chip to `PipelineDrakonView.tsx`'s toolbar, `usePipelineExecution` needs to expose which execution engine is actually driving a given run (it currently only reads `VITE_USE_DETERMINISTIC` internally). That's real hook/data-plumbing work — a distinct, larger slice, not a completion pass.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-slice7-routetree-regeneration]] — наступний розділ (2026 08 21 phase2 slice7 routetree regeneration)

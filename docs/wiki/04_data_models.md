@@ -67,3 +67,9 @@ erDiagram
         float pos_y
     }
 ```
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[wiki/05_component_catalog]] — наступний розділ (05 component catalog)

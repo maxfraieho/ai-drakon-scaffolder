@@ -46,3 +46,9 @@ dedicated vector store.
 
 Neutral: NotebookLM must continue to be referred to publicly as "Archivist AI" /
 "Knowledge Agent" per existing project compliance constraints.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0022-harness-adapter-abstraction]] — наступний розділ (0022 harness adapter abstraction)

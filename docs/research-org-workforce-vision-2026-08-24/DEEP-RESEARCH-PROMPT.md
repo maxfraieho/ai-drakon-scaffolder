@@ -110,3 +110,9 @@ back into this session (or paste it into the chat) — the next step is writing 
 ADR-0026 (or a new ADR-0027+) and a concrete `specs/NNN-.../spec.md` once the open
 questions above have real answers, following the same discipline every other slice this
 project has used (verify claims against live state, don't implement from a paraphrase).
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

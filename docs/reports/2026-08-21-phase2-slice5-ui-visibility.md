@@ -74,3 +74,9 @@ A compact badge (`data-testid="validator-compat-badge"`, `data-variant={state}`)
 ## 6. GitNexus
 
 Reindexed on `.184` (`analyze --force --wal-checkpoint-threshold 67108864`) before AGY's inspection phase, confirmed fresh via direct cypher query. Not re-reindexed after this slice's commit within this report (should be re-run post-push per the standing "reindex after every push" rule); the next session/agent touching this repo should verify `list`'s `Commit` field matches HEAD before relying on query results.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-slice6-execution-provenance]] — наступний розділ (2026 08 21 phase2 slice6 execution provenance)

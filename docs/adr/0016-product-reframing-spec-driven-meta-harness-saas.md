@@ -49,3 +49,9 @@ repository; the DRAKON IDE becomes a feature of the platform rather than the
 product; several experiments must be abandoned.
 
 Neutral: no code changes on acceptance. This ADR authorises 0017–0025.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0017-monorepo-with-workspace-tooling]] — наступний розділ (0017 monorepo with workspace tooling)

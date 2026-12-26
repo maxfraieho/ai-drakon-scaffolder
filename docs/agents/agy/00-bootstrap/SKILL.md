@@ -1,5 +1,7 @@
 -
 
 ## Семантичні зв'язки
+**Цей документ є частиною:** [[agents/_INDEX]]
 
-- describes: [[AGENTS|AI-DRAKON Platform — Agent & Developer Guide]]
+**Цей документ пов'язаний з:**
+- [[agents/_INDEX]] — переглянути всі документи розділу

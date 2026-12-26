@@ -41,3 +41,9 @@
 
 - GitHub: https://github.com/maxfraieho/ai-drakon-scaffolder
 - Deployed: https://ai-drakon-scaffolder.pages.dev
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

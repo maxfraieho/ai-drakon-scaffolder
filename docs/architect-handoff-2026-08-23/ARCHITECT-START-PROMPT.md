@@ -89,3 +89,9 @@ Europe/Zurich, do not implement or design around it being ready.
   real coding work gets delegated to `agy` fleet agents using their own GitNexus MCP for
   code search first (mandatory on this project, not optional) — write the plan assuming
   that division of labor, not a single session doing all the typing.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

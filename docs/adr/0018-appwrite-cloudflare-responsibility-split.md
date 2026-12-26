@@ -51,3 +51,9 @@ internal callers.
 
 Neutral: billing is read from a D1 replica on the hot path for latency, with
 Appwrite remaining authoritative.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0019-mcp-exposure-model]] — наступний розділ (0019 mcp exposure model)

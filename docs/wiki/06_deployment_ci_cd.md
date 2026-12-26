@@ -38,3 +38,9 @@ export NODE_OPTIONS="--max-old-space-size=4096"
 * **Cloudflare Worker**: Шлюз `drakon-antigravity-worker` проксіює API запити.
 * **Appwrite Cloud**: Автентифікація користувачів (Auth) та безсерверні функції (Functions).
 * **Git Push Workflow**: поточний checkout працює на `main`. Cloudflare Pages build hook/deploy належить зовнішній Cloudflare-конфігурації; у репозиторії немає workflow, що деплоїть Pages. Push у `feature/astryx-ui` більше не є правилом.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

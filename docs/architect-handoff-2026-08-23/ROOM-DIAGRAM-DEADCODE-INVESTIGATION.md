@@ -155,3 +155,9 @@ This is a third independent source (direct Cloudflare API read, not just repo gr
 **What should change, if anything:** not the tenancy work itself, but two small process notes for whoever picks up Slice 3.3/3.4:
 - Re-verify `VITE_USE_REALTIME_SYNC` is genuinely unset in the actual Cloudflare Pages dashboard build env (not just tracked repo config) before assuming the frontend caller is fully inert — this investigation could not check dashboard-only env vars from this host.
 - ADR-0006 should be marked `superseded-by` (referencing commit `e0f1a779`'s "collapse .lovable/" change) — it currently claims Cloudflare Pages builds from `.lovable/`, which has been false since 2026-08-20 and could mislead a future investigator the way it nearly misled this one.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

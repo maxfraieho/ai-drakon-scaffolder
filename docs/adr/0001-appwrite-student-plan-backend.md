@@ -60,3 +60,9 @@ superseded-by: null
 
 ## Додаткова інформація
 Рішення реконструйовано на основі архітектурної документації `MASTER-CONTEXT.md`. Усі функції агентів (`Docs-Agent`, `Architect-Agent`, `drakon-codegen`, `semantic-graph`, `deterministic-engine`) функціонують у рамках Appwrite Cloud Functions, взаємодіючи з фронтендом через проміжний шлюз на Cloudflare Workers (див. ADR-0002).
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0002-cloudflare-workers-routing-auth]] — наступний розділ (0002 cloudflare workers routing auth)

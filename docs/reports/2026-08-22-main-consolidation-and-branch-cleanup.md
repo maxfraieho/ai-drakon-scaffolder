@@ -100,3 +100,9 @@ Per the prior coordination report's own suggested ordering (not yet re-confirmed
 ## 16. ai-memory write-back `[AI_MEMORY]`
 
 Written: `decisions/2026-08-22-main-consolidation.md` (pinned), covering the full consolidation, the CF Pages investigation, and the `/user/tokens/verify` token-troubleshooting lesson. No secrets included.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-22-minio-storage-migration-plan]] — наступний розділ (2026 08 22 minio storage migration plan)

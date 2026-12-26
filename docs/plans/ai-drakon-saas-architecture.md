@@ -1502,3 +1502,9 @@ Twelve steps. Nine of them use code that already exists.
 ---
 
 *Analysis grounded in direct reads of `/home/vokov/projects/ai-drakon-scaffolder` at branch `feature/astryx-ui`, supplemented by GitNexus MCP against the `main`-derived index. Load-bearing claims were cross-verified by direct file read, per the known index-staleness caveat. Evidence gaps are listed explicitly in §8.3 rather than papered over.*
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[plans/_INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[plans/_INDEX]] — переглянути всі документи розділу

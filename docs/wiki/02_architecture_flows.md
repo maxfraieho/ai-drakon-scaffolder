@@ -59,3 +59,9 @@ Frontend використовує React + TanStack Router; цей repository bui
 
 * **Проблема SSR-гідрації**: Компоненти `DrakonEditor.tsx`, `yjs` (WebRTC) та `@monaco-editor/react` безпосередньо звертаються до `window`, `document` та Canvas API, що під час SSR викликає `ReferenceError`.
 * **Рішення (`ClientOnly.tsx`)**: Використовується захисний компонент `src/components/app/ClientOnly.tsx`, який відкладає рендеринг Canvas, Yjs та Monaco до моменту монтування на клієнті.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[wiki/03_api_reference]] — наступний розділ (03 api reference)

@@ -55,3 +55,9 @@ Agent pipelines мають два пов'язані сценарії: code → D
 ## Додаткова інформація
 
 Evidence: `services/architect-agent/pipelines/pipeline_a.drakon.json`, `pipeline_b.drakon.json`, `services/architect-agent-flue/workflows/pipeline-a.ts`, `pipeline-b.ts`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[sdd-book/0013-single-github-project-config]] — наступний розділ (0013 single github project config)

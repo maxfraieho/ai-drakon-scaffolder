@@ -55,3 +55,9 @@ superseded-by: null
 ## Додаткова інформація
 
 Джерело правила: `specs/000-baseline/spec.md` інваріант 2. Парність generated route tree уточнена в ADR-0007.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0007-tanstack-start-routetree-contract]] — наступний розділ (0007 tanstack start routetree contract)

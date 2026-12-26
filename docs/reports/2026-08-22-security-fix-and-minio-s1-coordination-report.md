@@ -181,3 +181,9 @@ See the standalone memory consolidation note written to project memory (`project
 **No DNS change was performed.**
 **No R2 bucket was created.**
 **No credential was rotated or revoked at the provider level.**
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-22-slice-s2-storage-wiring]] — наступний розділ (2026 08 22 slice s2 storage wiring)

@@ -122,3 +122,9 @@ Before merge: `git branch -D slice/s2-storage-wiring` on `.30` (nothing else ref
 ## 20. Next approved step
 
 Per the coordinator prompt: **Slice S3 only after the Cloudflare account payment-method/account gate is confirmed.** Do not start unrelated work. Provider-level MinIO credential rotation also remains outstanding from the earlier security-fix slice.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-23-openbot-harnessadapter-revised-plan]] — наступний розділ (2026 08 23 openbot harnessadapter revised plan)

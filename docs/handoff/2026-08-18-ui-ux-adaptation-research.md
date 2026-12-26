@@ -115,3 +115,9 @@ NotebookLM-блокноти `Astryx` і `Impeccable: A Design Language for AI Co
 | F6 unavailable feature | Empty/planned state needs clear context and next step; avoid dead-end surfaces. | Частково: planned status пояснено, вихід до доступної альтернативи відсутній. |
 
 Astryx chat recommendations: `/impeccable clarify` для CTA, `/impeccable harden` для empty/error states, `/impeccable adapt` для responsive navigation, `/impeccable polish` і `/impeccable typeset` для final consistency. Для Codegen acceptance criteria: explicit labels на кшталт `Згенерувати flowchart`, `Відкрити в редакторі`, `Назад до preview`; loading/error feedback; явний `Cancel and Restart` або equivalent escape.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[handoff/_INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[handoff/_INDEX]] — переглянути всі документи розділу

@@ -212,3 +212,8 @@ never a `[[migrations]]` entry. Always `--dry-run` first — the two failure mod
 were both caught before touching live state, but only because dry-run/deploy-time errors
 were checked rather than assumed clean.
 
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

@@ -54,3 +54,9 @@ cross-tenant data leak. It must land with deny-by-default, per-route tests, and 
 staged rollout.
 
 Neutral: existing single-user deployments continue to work as a tenant of one.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0026-organizational-ai-workforce-vision]] — наступний розділ (0026 organizational ai workforce vision)

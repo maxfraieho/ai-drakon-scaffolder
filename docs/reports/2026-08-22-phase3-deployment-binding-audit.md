@@ -224,3 +224,9 @@ Repeated from §10.8 for visibility: `cloudflare-worker/wrangler.toml`, `wrangle
 **No deployment was performed.**
 **No commit was created.**
 **No push was performed.**
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-22-phase3-slice0-boundary-inventory]] — наступний розділ (2026 08 22 phase3 slice0 boundary inventory)

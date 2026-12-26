@@ -189,3 +189,9 @@ mkdir -p specs/000-baseline
 ### 📌 Коротке резюме (Executive Summary)
 
 Проєкт `ai-drakon-scaffolder` має високий рівень готовності до впровадження SDD та MADR v3.x, оскільки вся ключова інформація вже зібрана, але страждає від дезорганізації файлів. Головне архітектурне багатство — таблиця рішень у `MASTER-CONTEXT.md` — трансформується у 4 ретроактивні ADR (`Appwrite`, `Cloudflare Workers`, `GitNexus`, `MemPalace`), тому прапорець `enable_adr: true` є обов'язковим. Дублювання блоку GitNexus між `CLAUDE.md` та `AGENTS.md` вирішується простою дедуплікацією на користь `AGENTS.md`. Першочерговим інженерним захистом стане створення `specs/000-baseline/spec.md` та Characterization-тестів для критичного шляху генерації коду `src/lib/codegen/codegenApi.ts:47-96`. Повний перехід є компактною задачею обсягом в один робочий тиждень (3–5 днів), а першим практичним кроком є запуск `copier copy` з параметром `enable_adr=true`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[handoff/_INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[handoff/2026-08-18-ui-ux-adaptation-research]] — наступний розділ (2026 08 18 ui ux adaptation research)

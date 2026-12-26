@@ -46,3 +46,9 @@ adapters without becoming a lowest-common-denominator type.
 
 Neutral: the Python agents are retained until an adapter exists for them; they
 are not deleted as part of this decision.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0023-model-provider-routing-strategy]] — наступний розділ (0023 model provider routing strategy)

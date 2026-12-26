@@ -50,3 +50,9 @@ during Phase 0; Cloudflare Pages build configuration needed re-pointing from
 
 Neutral: Python services remain in-tree under `services/` with their own
 `pyproject.toml`, outside the JS workspace graph.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0018-appwrite-cloudflare-responsibility-split]] — наступний розділ (0018 appwrite cloudflare responsibility split)

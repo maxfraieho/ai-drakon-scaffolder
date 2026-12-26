@@ -53,3 +53,9 @@ The 13 `tsc --noEmit` errors need their own slice(s) to actually reduce, scoped 
 - `AdrViewer.tsx`, `NewProjectWizard.tsx`, `usePipelineExecution.ts` are unrelated, pre-existing, separate issues.
 
 This should be flagged to the architect for prioritization — it's real type-safety debt, not the "cheap, one-slice cleanup" every prior report (including the plan this task itself was based on) assumed it was.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-ui-ux-plan-oracle-opus]] — наступний розділ (2026 08 21 phase2 ui ux plan oracle opus)

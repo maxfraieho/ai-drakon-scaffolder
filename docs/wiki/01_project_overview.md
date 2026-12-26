@@ -28,3 +28,9 @@
 * **SSR Hydration Guard (ClientOnly)**: Для компоненти, що звертаються до `window`, `document` або DOM Canvas API (Monaco Editor, Yjs, DrakonEditor), використовується компонент захисту SSR-потоку `ClientOnly.tsx` (`src/components/app/ClientOnly.tsx`).
 * **Синхронізація Staging-середовища (`.lovable/src/`)**: Cloudflare Pages налаштовано на збірку з `.lovable/`. Будь-які зміни в `src/` або `package.json` синхронізуються через `rsync -av --delete src/ .lovable/src/` перед комітом.
 * **Централізація Навігації**: Навігація централізована у `src/components/astryx/astryx-nav-config.ts` (DRY принцип для `AstryxHeader` та `AstryxSideNav`).
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[wiki/02_architecture_flows]] — наступний розділ (02 architecture flows)

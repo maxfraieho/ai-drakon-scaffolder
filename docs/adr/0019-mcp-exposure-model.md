@@ -48,3 +48,9 @@ may lose tools they currently receive; the surface must be versioned and the
 change announced.
 
 Neutral: tool names and semantics are preserved — only visibility changes.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0020-policy-engine-design]] — наступний розділ (0020 policy engine design)

@@ -55,3 +55,9 @@ superseded-by: null
 ## Додаткова інформація
 
 Цей ADR є нормативною шапкою для T-230–T-239 у plan 002. Component migration не змінює domain semantics діаграм.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[sdd-book/0010-langgraph-agent-orchestration]] — наступний розділ (0010 langgraph agent orchestration)

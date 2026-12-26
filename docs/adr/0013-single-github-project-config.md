@@ -55,3 +55,9 @@ superseded-by: null
 ## Додаткова інформація
 
 Evidence: `services/architect-agent-flue/src/tools/project-pipelines.ts`, `services/crisis-bot/pyproject.toml`, `services/crisis-bot/docs/plans/2026-05-17-crisis-bot-langgraph.md`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0014-pilot-project-vydra-swiss-survey]] — наступний розділ (0014 pilot project vydra swiss survey)

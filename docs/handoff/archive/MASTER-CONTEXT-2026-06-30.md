@@ -109,3 +109,9 @@
 ## 🔗 Репозиторій
 - **GitHub:** https://github.com/maxfraieho/ai-drakon-scaffolder
 - **Deployed:** https://ai-drakon-scaffolder.pages.dev
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[handoff/_INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[handoff/_INDEX]] — переглянути всі документи розділу

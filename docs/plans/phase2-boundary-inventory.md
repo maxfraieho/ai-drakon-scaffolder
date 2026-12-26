@@ -437,3 +437,9 @@ export function parseFrontmatter(text: string): { frontmatter: Record<string, an
    - Lines 2652–2673 expose `tree`, `file`, and `branches` publicly (using worker server-side tokens), shadowing lines 2841, 2850, and 2881. During Phase 2 dead-code removal, confirm whether read-only GitHub access is intended to remain fully unauthenticated or if tenant authentication should eventually guard these routes.
 3. **`validateIrDeterministic` Convergence in Worker:**
    - Cloudflare Worker currently bundles an abbreviated 18-line version of `validateIrDeterministic` with error code `DANGLING_REFERENCE`. When migrating to `packages/drakon-ir`, the worker can import the complete canonical validator from `@ai-drakon/drakon-ir` (which uses `DANGLING_POINTER` and includes BFS orphan checks), aligning worker error reporting with the frontend HTSE test suite.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[plans/_INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[plans/_INDEX]] — переглянути всі документи розділу

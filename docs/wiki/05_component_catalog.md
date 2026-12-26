@@ -13,3 +13,9 @@
 ## 4. Компоненти DrakonEditor
 * **Canvas & Monaco Editor**: Використовують browser APIs; `ClientOnly` застосовується там, де компонент його обгортає. Не трактувати каталог як доказ глобального SSR runtime.
 * **NewDrakonDialog & FormatInspector**: Декомпозитовані модальні діалоги та тулбари, винесені у `src/components/drakon/`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[wiki/06_deployment_ci_cd]] — наступний розділ (06 deployment ci cd)

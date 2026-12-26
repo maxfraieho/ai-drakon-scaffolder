@@ -126,3 +126,9 @@ No other delegation was used. Rule 5 (`.184` wins on disagreement) was never inv
 Reasoning: with the contract (Slice 2) and the policy/gate evaluator (Slice 3) both extracted and characterization-backed, the next-highest-value remaining duplication from the original inventory is the IR conversion/validation logic split between `src/lib/htse/{diagram-to-ir.ts,ir-to-diagram.ts,ir-validator-core.ts}` and the inline worker copy in `cloudflare-worker/worker-mcp-drakon.js` (a genuinely diverged pair, unlike `GateVerdict`/`PipelineEvent` which were only cosmetically different -- the worker's `validateIrDeterministic` is a 4-rule subset missing BFS orphan detection and using a different error code). This is a bigger, riskier slice than either Slice 2 or 3 (it touches the Worker, which nothing in Phase 2 has touched yet) and should get its own dedicated characterization pass on the worker's inline logic before any extraction begins -- but it's the natural next boundary, not `packages/policy-engine`-adjacent work, and not yet started here.
 
 Not started in this run, per instructions.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-slice4-ir-validator-reconciliation]] — наступний розділ (2026 08 21 phase2 slice4 ir validator reconciliation)

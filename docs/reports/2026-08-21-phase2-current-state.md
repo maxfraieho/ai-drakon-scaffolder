@@ -50,3 +50,9 @@
 2. **Root-cause the Pipelines list failure** — not a UI task; blocks real end-to-end testing of `PipelineDrakonView` and any future engine-provenance work there. Worth its own investigation slice.
 3. **`usePipelineExecution` engine-descriptor plumbing** — small, focused hook change to expose langgraph-vs-deterministic, unlocking accurate `PipelineDrakonView` toolbar provenance as a quick follow-up once done.
 4. **`/system/boundaries` page** — larger, new route, from the original UI plan.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-slice2-harness-contract]] — наступний розділ (2026 08 21 phase2 slice2 harness contract)

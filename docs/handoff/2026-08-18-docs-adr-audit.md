@@ -266,3 +266,9 @@
 ## Методика та межі
 
 MADR-кандидат = рішення з альтернативами, довгим впливом або новими інваріантами. Reference не конвертувати в ADR. Empty `-`/ `#` files = stale placeholders. Повну code-claim перевірку повторити через GitNexus `query()`/ `context()` після відновлення MCP transport.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[handoff/_INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[handoff/2026-08-18-sdd-adr-integration-research]] — наступний розділ (2026 08 18 sdd adr integration research)

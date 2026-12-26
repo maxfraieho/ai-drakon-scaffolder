@@ -411,3 +411,9 @@ Slices 3.1, 3.2, 3.5, 3.6 are pure `git revert` — no schema, no config, no liv
 6. **Deployment:** "official unmodified Docker image + config overlay (agents.yaml, .env, CEL policies)" is the standard supported pattern — forking not required unless touching internal supervisor/gateway core.
 7. **Pluggability:** "Bring any AG-UI agent" is real — remote agents register via `remote-ag-ui` endpoints in `agents.yaml`. Real admin routes: `/admin/plugins` (MCP server/grant/skill management), `/admin/audit` (allowed/refused action logs).
 Unverified: gVisor performance under concurrency, exact CEL selector-granularity schema (not fully published in open alpha docs).
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-23-openbot-verifier-final-synthesis]] — наступний розділ (2026 08 23 openbot verifier final synthesis)

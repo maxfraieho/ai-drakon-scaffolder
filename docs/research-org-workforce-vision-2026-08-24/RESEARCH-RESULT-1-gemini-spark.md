@@ -344,3 +344,9 @@ second (larger) research pass is compared against this one:
 - **The 4-Gate Policy Engine adaptation (§6.3)** is grounded correctly — ADR-0020's four
   gates (safety/policy/confidence/cost) are real and already implemented, this is a
   plausible reuse.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

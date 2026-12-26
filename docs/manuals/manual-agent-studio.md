@@ -1,5 +1,7 @@
 -
 
 ## Семантичні зв'язки
+**Цей документ є частиною:** [[manuals/_INDEX]]
 
-- supports: [[claude-prompts/EXPORT_SKILLS_FROM_OPI|EXPORT_SKILLS_FROM_OPI]]
+**Цей документ пов'язаний з:**
+- [[manuals/_INDEX]] — переглянути всі документи розділу

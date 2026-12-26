@@ -208,3 +208,9 @@ for this vision as of this ADR's authoring. Related, narrower precedent already 
 codebase: ADR-0025 (tenancy boundary), Slice 3.4a/4.4 (per-agent-role `harness_specs` and
 `allowed_tools` — the closest existing implementation of "each specialized role gets a
 scoped agent").
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0027-fix-harness-spec-race-and-agents-datasource]] — наступний розділ (0027 fix harness spec race and agents datasource)

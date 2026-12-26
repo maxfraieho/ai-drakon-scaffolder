@@ -56,3 +56,9 @@ Separately: `docs/reports/2026-08-21-phase2-slice1-characterization.md` through 
 ## 6. Non-goals respected
 
 No changes to gate/deterministic-engine semantics. No new imports/bundling step introduced into the worker (still raw inlined JS, per its existing deployment model). No tenancy work. No Phase 3 work. No broad IR conversion redesign — only the validator function's rule body changed.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-slice5-ui-visibility]] — наступний розділ (2026 08 21 phase2 slice5 ui visibility)

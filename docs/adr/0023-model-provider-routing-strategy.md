@@ -39,3 +39,9 @@ Negative: adds a hop on the hottest path — the router must be edge-local and
 must fail closed on quota, which will surface as user-visible refusals.
 
 Neutral: the existing proxy endpoint remains a supported provider option.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0024-audit-and-trace-model]] — наступний розділ (0024 audit and trace model)

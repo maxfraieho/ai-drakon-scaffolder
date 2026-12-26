@@ -244,4 +244,8 @@ a recursive-delegation billing model). Governed by `docs/adr/0026-organizational
   both CURRENT-PLAN docs and both ADR sequences (tenancy: up to 0025; this: 0026+)
   mentally reconciled when planning either one.
 
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
 
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

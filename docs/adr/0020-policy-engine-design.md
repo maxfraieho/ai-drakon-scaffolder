@@ -50,3 +50,9 @@ legacy call, then reject.
 
 Neutral: the four-gate semantics are preserved exactly; this ADR changes where
 the policy comes from, not what it means.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0021-knowledge-plane-design]] — наступний розділ (0021 knowledge plane design)

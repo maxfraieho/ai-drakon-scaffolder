@@ -58,3 +58,9 @@ redesign; not started.
 
 Item 1 (IconRail dedup) -- frontend-only, bounded, matches "по фронтенду"
 scope Q asked for. Delegating to Pi on `.30`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

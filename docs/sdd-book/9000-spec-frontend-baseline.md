@@ -115,3 +115,9 @@ export async function generateDrakonCode(input: CodegenParams): Promise<CodegenR
 - Обробка подій маніпулятора миші, перетягування (drag-and-drop) та малювання ліній зв'язків.
 - Внутрішня реалізація нейромережевих моделей кодогенерації (NIM / LLM backend).
 - UI-handoff F3 у `src/pages/CodegenPage.tsx` (codegen → editor) не змінює чинний контракт `generateDrakonCode` у `src/lib/codegen/codegenApi.ts:47-96`; GWT-сценарії цього API залишаються as-is.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[sdd-book/9001-spec-backend-baseline]] — наступний розділ (9001 spec backend baseline)

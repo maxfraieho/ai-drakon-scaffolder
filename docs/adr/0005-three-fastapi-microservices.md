@@ -72,3 +72,9 @@ superseded-by: null
 ## Додаткова інформація
 
 Контракти портів та обов'язкових ендпоінтів зафіксовані у `specs/001-backend-agents-baseline/spec.md`. Відповідні змінні середовища задаються у файлах `.env` відповідних каталогів `services/*`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0006-lovable-mirror-sync-build-contract]] — наступний розділ (0006 lovable mirror sync build contract)

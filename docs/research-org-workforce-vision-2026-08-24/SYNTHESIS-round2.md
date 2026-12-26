@@ -231,3 +231,9 @@ numbering, whether `packages/tenancy` conventions match what's assumed here) aga
 LIVE codebase via GitNexus before turning this into an actual architect plan / ADR-0027 /
 `specs/NNN-.../spec.md` — same discipline as every prior slice. This document is
 input to that verification, not a substitute for it.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

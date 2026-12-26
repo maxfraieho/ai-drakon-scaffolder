@@ -55,3 +55,9 @@ superseded-by: null
 ## Додаткова інформація
 
 Нормативна procedure деталізована в `docs/for-agents/debt-and-promotion-policy.md`.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0009-astryx-canonical-design-system]] — наступний розділ (0009 astryx canonical design system)

@@ -63,3 +63,9 @@ Untouched: `src/routeTree.gen.ts` (touched again by local `pnpm build`, same pre
 
 - **`/github` destination decision** — needs a product call: either restore a standalone `/github` route (repository file browser as its own page) or repoint the two `REFACTORING_STEPS` entries using it to something that exists today (e.g. open `GitHubPanel` within the current diagram editor context). Not mechanical, needs input.
 - Recommend re-running `tsc --noEmit` after that decision lands — this slice reduced the *route-contract* error count from 10 to 1, but did not (and was never scoped to) touch the 3 unrelated errors.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-22-phase3-deployment-binding-audit]] — наступний розділ (2026 08 22 phase3 deployment binding audit)

@@ -105,3 +105,9 @@ a typo could be a real safety issue in a factory-floor context, not just an inco
   likely needs a finer-grained key than `agent_name` alone (role AND individual), which
   none of the current three flows provide yet — flagged as a genuine gap for the
   deep-research pass to reason about, not something already solved.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

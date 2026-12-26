@@ -49,3 +49,9 @@ Untouched (per AGY's own list + the coordinator's non-goals): `packages/harness-
 - Wire `ProvenanceChip` into `EvidenceDrawer.tsx` (header, next to PASSED/BLOCKED) and `PipelineDrakonView.tsx` (toolbar, next to execution status badges) — both identified by AGY as safe insertion points, deferred here for diff size.
 - The stale `src/routeTree.gen.ts` keeps resurfacing every slice; still worth its own small regeneration slice.
 - `.30`'s background `claude --bg` session should invoke `claude` via `edgee`, not the raw binary, per the standing repo convention — noted for any future session dispatched there.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-slice6b-evidence-drawer-provenance]] — наступний розділ (2026 08 21 phase2 slice6b evidence drawer provenance)

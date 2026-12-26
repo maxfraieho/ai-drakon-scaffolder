@@ -105,3 +105,9 @@ Authorization: Bearer <jwt>
 * **401 Unauthorized:** Відсутній або недійсний JWT токен.
 * **404 Not Found:** Запитуваний ресурс не існує.
 * **500 Internal Server Error:** Помилка Worker або бекенду Appwrite.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[wiki/04_data_models]] — наступний розділ (04 data models)

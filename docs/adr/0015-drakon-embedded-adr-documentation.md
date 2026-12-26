@@ -104,3 +104,9 @@ superseded-by: null
 - Log4brains дослідження: NotebookLM notebook `ADR_tool` (id: 8cd52562)
 - Попередній ADR/SDD research: [`2026-08-18-sdd-adr-integration-research.md`](file:///home/vokov/workspace/ai-drakon-scaffolder/docs/handoff/2026-08-18-sdd-adr-integration-research.md)
 - Immutability principle: MADR canonical — accepted ADR is an immutable historical record
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0016-product-reframing-spec-driven-meta-harness-saas]] — наступний розділ (0016 product reframing spec driven meta harness saas)

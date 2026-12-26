@@ -368,3 +368,9 @@ to what was actually done tonight.
 4. **Spec 002's stated scope excludes backend security tasks (T-225–T-229)** — reconcile against
    tonight's Slice 3.1/3.2/3.6 Cloudflare Worker security refactor to confirm it was judged under
    the correct spec.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

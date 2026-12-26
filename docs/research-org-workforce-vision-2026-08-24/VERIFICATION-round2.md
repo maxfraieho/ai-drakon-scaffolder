@@ -46,3 +46,9 @@ SYNTHESIS-round2.md's concrete technical claims hold up against live code. No in
 mechanisms, no stale line numbers, no naming collisions. Safe to treat as verified input
 for the next architect planning pass (a Slice 5.1-style plan or `specs/NNN-.../spec.md`),
 per the `notebooklm-research-pipeline` skill's step 7.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

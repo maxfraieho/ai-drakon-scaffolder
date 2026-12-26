@@ -673,3 +673,9 @@ reads of the live checkout at `phase0-stabilize` / `0f984a12`.
 - No factual claim was added that is not traceable to ADR-0026, `SYNTHESIS-round2.md`,
   diagram 2, or a live-code observation cited inline. The one genuinely new *decision* is
   §4.2 Part 2 (the provenance columns), which is flagged as a decision, not a finding.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

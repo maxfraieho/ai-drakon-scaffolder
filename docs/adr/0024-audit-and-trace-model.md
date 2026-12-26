@@ -47,3 +47,9 @@ Negative: write volume on the hot path; trace storage growth requires a retentio
 policy from day one, not retrofitted.
 
 Neutral: the existing `GateVerdict` shape is reused as the trace event payload.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[adr/0025-tenancy-boundary]] — наступний розділ (0025 tenancy boundary)

@@ -42,3 +42,9 @@ the difference Slice 3.2's declarative `ROUTE_AUTH` table is meant to eliminate 
 `/v1/pipeline/execute-deterministic/status` (owner-check confirmed via direct source —
 D23 — but no fetch-level test yet), and the remaining ~60 dispatch conditions not flagged
 as security-relevant by any audit this round.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

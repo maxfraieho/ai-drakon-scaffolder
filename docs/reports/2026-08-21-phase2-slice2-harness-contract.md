@@ -137,3 +137,9 @@ All four Slice 1-characterized behaviors are **unchanged**, confirmed by the unm
 Reasoning: the contract boundary now exists and is proven stable (types extracted, all consumers compiling, characterization suite untouched and green). The next highest-value, still-boundable slice is extracting the four-gate evaluator loop itself out of `services/deterministic-engine/src/main.ts` into `packages/policy-engine`, now that it has both (a) a shared type it can depend on without re-declaring, and (b) a 20-test characterization suite that will catch any accidental behavior drift during the extraction -- exactly the safety net this two-slice sequence was built to produce. The IR-validator reconciliation is a reasonable alternative, but the policy-engine extraction is more directly enabled by what Slice 2 just finished (a contract to import) and is explicitly named as the next step in the boundary inventory's own sequencing.
 
 Not started in this run, per instructions.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[reports/2026-08-21-phase2-slice3-policy-engine]] — наступний розділ (2026 08 21 phase2 slice3 policy engine)

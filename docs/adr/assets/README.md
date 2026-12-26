@@ -29,3 +29,9 @@ SVG-файли для accepted/deprecated ADR підпадають під immuta
 - Зміна діаграми → новий ADR із `supersedes`, новий SVG snapshot
 
 Див. [ADR-0015](../0015-drakon-embedded-adr-documentation.md).
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу

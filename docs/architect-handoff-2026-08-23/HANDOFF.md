@@ -214,3 +214,9 @@ ARCHITECT-START-PROMPT.md for the concrete task framing. Short version: Slice 3.
 fully done, deployed, and unblocks `3.5` (generic runner registry) and `4.4`
 (tenant-filtered MCP). Plan whichever one goes first, at the same detail level Slice
 3.2/3.3/3.4a got before implementation.
+
+## Семантичні зв'язки
+**Цей документ є частиною:** [[INDEX]]
+
+**Цей документ пов'язаний з:**
+- [[INDEX]] — переглянути всі документи розділу
