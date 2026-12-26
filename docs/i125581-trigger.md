@@ -4,7 +4,7 @@ tags: []
 updated: "2026-12-26"
 ---
 
-trigger hook run i125581 recon
+trigger hook run i125581 docker
 
 ## Семантичні зв'язки
 **Цей документ є частиною:** [[INDEX]]
